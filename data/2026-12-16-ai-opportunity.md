@@ -1,6 +1,6 @@
 # 商用情报简报 · 2026-12-16（自动抓取实版）
 
-- 刷新时间：2026-12-16 03:58 UTC
+- 刷新时间：2026-12-16 19:10 UTC
 - 抓取监测：[/monitoring.html](../monitoring.html)
 - 原则：仅保留可核验数据；无证据不写
 
@@ -36,9 +36,9 @@
 - 成功：6
 - 失败：0
 
-- openai_news: status=200, latency=126ms 
-- openai_ads: status=200, latency=90ms 
-- carb_act: status=200, latency=57ms 
-- carb_fact: status=200, latency=65ms 
-- daimler: status=200, latency=731ms 
-- torc: status=200, latency=173ms 
+- openai_news: status=200, latency=144ms 
+- openai_ads: status=200, latency=632ms 
+- carb_act: status=200, latency=68ms 
+- carb_fact: status=200, latency=53ms 
+- daimler: status=200, latency=755ms 
+- torc: status=200, latency=422ms 
